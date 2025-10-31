@@ -3,7 +3,7 @@ import pandas as pd
 
 def load_data():
 
-    olympics_folder = '/Users/kowal/Library/CloudStorage/OneDrive-SekIIZürich/Informatics/ADA/olympics'
+    olympics_folder = './olympics'
     results_folder = os.path.join(olympics_folder, 'results')
 
     # List all CSV files in olympics folder
